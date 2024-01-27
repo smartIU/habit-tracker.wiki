@@ -18,7 +18,6 @@
 - [Reset progress](https://github.com/smartIU/habit-tracker/wiki/Reset-progress)
 - [Delete a habit](https://github.com/smartIU/habit-tracker/wiki/Delete-a-habit)
 - [List habits](https://github.com/smartIU/habit-tracker/wiki/List-habits)
-- [Analyze](https://github.com/smartIU/habit-tracker/wiki/Analyze)
 
 ### Analyses
 
