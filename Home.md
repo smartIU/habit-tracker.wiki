@@ -12,7 +12,8 @@ Here you can find command line examples for common requests:
 * [Return the longest run streak of all defined habits.](https://github.com/smartIU/habit-tracker/wiki/FAQ_7)
 * [Return the longest run streak for a given habit.](https://github.com/smartIU/habit-tracker/wiki/FAQ_8)
 
-Or you can browse the complete list of available
+
+And you can browse the complete list of available
 
 ### Actions
 
