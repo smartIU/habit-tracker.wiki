@@ -3,14 +3,14 @@
 
 Here you can find command line examples for common requests:
 
-* [How to create a daily check-off task?](https://github.com/smartIU/habit-tracker/wiki/FAQ_1)
-* [How to create a task that has to be completed twice per week?](https://github.com/smartIU/habit-tracker/wiki/FAQ_2)
-* [How to complete a task?](https://github.com/smartIU/habit-tracker/wiki/FAQ_3)
-* [With which habits did I struggle most last month?](https://github.com/smartIU/habit-tracker/wiki/FAQ_4)
-* [What's the list of my current daily habits?](https://github.com/smartIU/habit-tracker/wiki/FAQ_6)
-* [Return a list of all currently tracked habits.](https://github.com/smartIU/habit-tracker/wiki/FAQ_5)
-* [Return the longest run streak of all defined habits.](https://github.com/smartIU/habit-tracker/wiki/FAQ_7)
-* [Return the longest run streak for a given habit.](https://github.com/smartIU/habit-tracker/wiki/FAQ_8)
+- [How to create a daily check-off task?](https://github.com/smartIU/habit-tracker/wiki/FAQ_1)
+- [How to create a task that has to be completed twice per week?](https://github.com/smartIU/habit-tracker/wiki/FAQ_2)
+- [How to complete a task?](https://github.com/smartIU/habit-tracker/wiki/FAQ_3)
+- [With which habits did I struggle most last month?](https://github.com/smartIU/habit-tracker/wiki/FAQ_4)
+- [What's the list of my current daily habits?](https://github.com/smartIU/habit-tracker/wiki/FAQ_6)
+- [Return a list of all currently tracked habits.](https://github.com/smartIU/habit-tracker/wiki/FAQ_5)
+- [Return the longest run streak of all defined habits.](https://github.com/smartIU/habit-tracker/wiki/FAQ_7)
+- [Return the longest run streak for a given habit.](https://github.com/smartIU/habit-tracker/wiki/FAQ_8)
 
 
 And you can browse the complete list of available
