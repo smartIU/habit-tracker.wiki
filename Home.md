@@ -1,17 +1,16 @@
 ## Welcome to the habit progress tracker wiki
 
 
-Here you can find the command line examples for common requests.
+Here you can find command line examples for common requests:
 
 * [How to create a daily check-off task?](https://github.com/smartIU/habit-tracker/wiki/FAQ_1)
 * [How to create a task that has to be completed twice per week?](https://github.com/smartIU/habit-tracker/wiki/FAQ_2)
 * [How to complete a task?](https://github.com/smartIU/habit-tracker/wiki/FAQ_3)
 * [With which habits did I struggle most last month?](https://github.com/smartIU/habit-tracker/wiki/FAQ_4)
-* Return a list of all currently tracked habits.
-* Return a list of all habits with the same periodicity, e.g., What's the list of my current daily habits?
-* Return the longest run streak of all defined habits, i.e., What's my longest habit streak?
-* Return the longest run streak for a given habit.
-
+* [Return a list of all currently tracked habits.](https://github.com/smartIU/habit-tracker/wiki/FAQ_5)
+* [Return a list of all habits with the same periodicity, e.g., What's the list of my current daily habits?](https://github.com/smartIU/habit-tracker/wiki/FAQ_6)
+* [Return the longest run streak of all defined habits.](https://github.com/smartIU/habit-tracker/wiki/FAQ_7)
+* [Return the longest run streak for a given habit.](https://github.com/smartIU/habit-tracker/wiki/FAQ_8)
 
 Or you can browse the complete list of available
 
@@ -24,7 +23,6 @@ Or you can browse the complete list of available
 - [Reset progress](https://github.com/smartIU/habit-tracker/wiki/Reset-progress)
 - [Delete a habit](https://github.com/smartIU/habit-tracker/wiki/Delete-a-habit)
 - [List habits](https://github.com/smartIU/habit-tracker/wiki/List-habits)
-- [Analyze](https://github.com/smartIU/habit-tracker/wiki/Analyze)
 
 and 
 
