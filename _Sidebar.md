@@ -1,4 +1,4 @@
-# Actions
+### Actions
 
 - [Insert predefined habits](https://github.com/smartIU/habit-tracker/wiki/Insert-predefined-habits)
 - [Create a habit](https://github.com/smartIU/habit-tracker/wiki/Create-a-habit)
@@ -9,7 +9,7 @@
 - [List habits](https://github.com/smartIU/habit-tracker/wiki/List-habits)
 - [Analyze](https://github.com/smartIU/habit-tracker/wiki/Analyze)
 
-# Analyses
+### Analyses
 
 - [Current progress](https://github.com/smartIU/habit-tracker/wiki/Current-progress)
 - [Current streak](https://github.com/smartIU/habit-tracker/wiki/Current-streak)
