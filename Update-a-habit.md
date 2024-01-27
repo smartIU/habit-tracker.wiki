@@ -1,8 +1,8 @@
+## Update a habit
+
 ```commandline
 tracker.py update habit [-n NAME] [-t TASK] [-p PERIOD] [-g GOAL] [-u UNIT] [--json]
 ```
-
-## Update a habit
 
 positional arguments:
 - **habit**: id or name of the habit
