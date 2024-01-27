@@ -1,8 +1,8 @@
+## Check off or progress the task for a habit
+
 ```commandline
 tracker.py progress habit [-a AMOUNT] [-d DATE] [-s] [-e] [--json]
 ```
-
-## Check off or progress the task for a habit
 
 positional arguments:
 - **habit**: id or name of the habit
