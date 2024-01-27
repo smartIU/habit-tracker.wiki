@@ -1,4 +1,5 @@
-## Welcome to the habit progress tracker wiki.
+## Welcome to the habit progress tracker wiki
+
 
 Here you can find the command line examples for common requests.
 
