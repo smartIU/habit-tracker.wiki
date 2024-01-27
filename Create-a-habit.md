@@ -2,7 +2,7 @@
 tracker.py create name task [-p PERIOD] [-g GOAL] [-u UNIT] [--json]
 ```
 
-## create a new habit
+## Create a new habit
 
 positional arguments:
 - **name**: short name of the habit
