@@ -10,3 +10,11 @@
 - [Analyze](https://github.com/smartIU/habit-tracker/wiki/Analyze)
 
 # Analyses
+
+- [Current progress](https://github.com/smartIU/habit-tracker/wiki/Current-progress)
+- [Current streak](https://github.com/smartIU/habit-tracker/wiki/Current-streak)
+- [Past progress](https://github.com/smartIU/habit-tracker/wiki/Past-progress)
+- [Past streaks](https://github.com/smartIU/habit-tracker/wiki/Past-streaks)
+- [Max streak](https://github.com/smartIU/habit-tracker/wiki/Max-streak)
+- [Max break](https://github.com/smartIU/habit-tracker/wiki/Max-break)
+- [Completion rate](https://github.com/smartIU/habit-tracker/wiki/Completion-rate)
