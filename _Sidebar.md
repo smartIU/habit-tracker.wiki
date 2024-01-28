@@ -5,6 +5,7 @@
 - [How to complete a task?](https://github.com/smartIU/habit-tracker/wiki/FAQ_3)
 - [With which habits did I struggle most last month?](https://github.com/smartIU/habit-tracker/wiki/FAQ_4)
 - [What's the list of my current daily habits?](https://github.com/smartIU/habit-tracker/wiki/FAQ_6)
+- [When did I complete my task?](https://github.com/smartIU/habit-tracker/wiki/FAQ_9)
 - [Return a list of all currently tracked habits.](https://github.com/smartIU/habit-tracker/wiki/FAQ_5)
 - [Return the longest run streak of all defined habits.](https://github.com/smartIU/habit-tracker/wiki/FAQ_7)
 - [Return the longest run streak for a given habit.](https://github.com/smartIU/habit-tracker/wiki/FAQ_8)
